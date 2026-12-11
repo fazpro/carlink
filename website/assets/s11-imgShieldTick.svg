@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ShieldTick" filter="url(#filter0_i_0_14)">
+<path id="Vector" d="M16.995 3.77667L11.9533 1.88833C11.4308 1.69583 10.5783 1.69583 10.0558 1.88833L5.01417 3.77667C4.0425 4.14333 3.25417 5.28 3.25417 6.31583V13.7408C3.25417 14.4833 3.74 15.4642 4.33583 15.9042L9.3775 19.6717C10.2667 20.3408 11.7242 20.3408 12.6133 19.6717L17.655 15.9042C18.2508 15.455 18.7367 14.4833 18.7367 13.7408V6.31583C18.7458 5.28 17.9575 4.14333 16.995 3.77667ZM14.19 8.91L10.2483 12.8517C10.1108 12.9892 9.93667 13.0533 9.7625 13.0533C9.58833 13.0533 9.41417 12.9892 9.27667 12.8517L7.81 11.3667C7.68214 11.2373 7.61044 11.0627 7.61044 10.8808C7.61044 10.6989 7.68214 10.5244 7.81 10.395C8.07583 10.1292 8.51583 10.1292 8.78167 10.395L9.77167 11.385L13.2275 7.92917C13.4933 7.66333 13.9333 7.66333 14.1992 7.92917C14.465 8.195 14.465 8.64417 14.19 8.91Z" fill="#005FF9"/>
+</g>
+<defs>
+<filter id="filter0_i_0_14" x="0" y="0" width="22" height="23" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.65 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_14"/>
+</filter>
+</defs>
+</svg>
