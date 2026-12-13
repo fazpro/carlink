@@ -72,7 +72,9 @@ function makeBtn(el, onClick, label) {
 }
 const textOf = el => el.textContent.replace(/\s+/g, ' ').trim();
 const go = id => () => scrollToId(id);
-const openApp = () => { location.href = 'https://app.carlink.pro'; };
+// Sign in → the Carlink web app (CRM prototype). Same Vercel project: the app lives at the site root, the landing under /website/.
+const APP_URL = /(^|\.)carlink-mu\.vercel\.app$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '/#home' : 'https://carlink-mu.vercel.app/#home';
+const openApp = () => { location.href = APP_URL; };
 
 /* ---------------- buttons & links ---------------- */
 const btnMap = { 'Book a demo': go('cta2'), 'See it in 15 minutes': go('cta2'), 'See pricing': go('pricing'), 'Sign in': openApp };

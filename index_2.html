@@ -27658,4 +27658,10 @@ window.CaiOrb = (function () {
   if (window.Carlink && window.Carlink.route && window.Carlink.route.view === "ai") render(window.Carlink.route.id && byId(window.Carlink.route.id) ? window.Carlink.route.id : null);
 })();
 
-</script><!-- ai-js:end --></body></html>
+</script><!-- ai-js:end --><script>/* landing link: Log out → Carlink website */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.hm-pmenu__item--danger');
+  if (b && /log\s*out/i.test(b.textContent)) location.href = '/website/';
+});
+</script>
+</body></html>
