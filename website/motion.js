@@ -75,11 +75,15 @@ const go = id => () => scrollToId(id);
 // Sign in → the Carlink web app (CRM prototype). Same Vercel project: the app lives at the site root, the landing under /website/.
 const APP_URL = /(^|\.)carlink-mu\.vercel\.app$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '/#home' : 'https://carlink-mu.vercel.app/#home';
 const openApp = () => { location.href = APP_URL; };
+// inner pages of the website
+const FEATURE_PAGES = { 'Lead Management': 'lead-management', 'Dispatch': 'dispatch', 'Pricing Automation': 'pricing-automation', 'Invoicing': 'invoicing', 'Reports': 'reports', 'Account Security': 'account-security', 'Carlink Loadboard': 'loadboard', 'Customer Portal': 'customer-portal' };
+const openPage = f => () => { location.href = f + '.html'; };
+const openFeature = t => openPage('feature-' + FEATURE_PAGES[t]);
 
 /* ---------------- buttons & links ---------------- */
 const btnMap = { 'Book a demo': go('cta2'), 'See it in 15 minutes': go('cta2'), 'See pricing': go('pricing'), 'Sign in': openApp };
 $$('[data-name="Button - Liquid Glass - Text"],[data-name="Button · Book a demo"]').forEach(b => {
-  const t = textOf(b); if (btnMap[t]) makeBtn(b, btnMap[t]);
+  const t = textOf(b); if (btnMap[t]) makeBtn(b, t === 'Book a demo' && b.closest('#cta2') ? openPage('contact') : btnMap[t]);
 });
 
 /* ---------------- nav: tabs with sliding indicator + scroll-spy ---------------- */
@@ -99,7 +103,7 @@ function wireTabs(root) {
     t.classList.remove('bg-white'); t.style.background = 'transparent'; t.style.filter = 'none';
     t.style.paddingLeft = t.style.paddingRight = '28px';
     const label = textOf(t);
-    makeBtn(t, go(navMap[label]));
+    makeBtn(t, label === 'Blog' ? openPage('blog') : label === 'Contact' ? openPage('contact') : go(navMap[label]));
     t.addEventListener('mouseenter', () => place(t));
     t.addEventListener('focus', () => place(t));
   });
@@ -368,7 +372,7 @@ spotlight(wf);
 /* ---------------- Modules ---------------- */
 head(N('116:670'), 0); rv(N('116:671'), '', .3);
 ['116:674', '116:687'].forEach((id, i) => {
-  const c = N(id); if (!c) return; rv(c, 'zoom', .1 + i * .15); c.classList.add('mod-card'); c.style.cursor = 'pointer';
+  const c = N(id); if (!c) return; rv(c, 'zoom', .1 + i * .15); c.classList.add('mod-card'); makeBtn(c, openFeature(i ? 'Pricing Automation' : 'Reports'), i ? 'Pricing Automation' : 'Reports');
   c.lastElementChild.classList.add('mod-shot');
   $('[data-name="ArrowRight"]', c)?.classList.add('mod-arrow');
   $('[data-name="Icon tile"]', c)?.classList.add('ico-wig');
@@ -376,6 +380,7 @@ head(N('116:670'), 0); rv(N('116:671'), '', .3);
 const mlist = N('116:700');
 mlist && [...mlist.children].forEach((r, i) => {
   rv(r, 'left', .1 + i * .08); r.classList.add('mod-row');
+  const f = (r.dataset.name || '').replace('Row · ', ''); if (FEATURE_PAGES[f]) makeBtn(r, openFeature(f), f);
   $('[data-name="ArrowRight"]', r)?.classList.add('mod-arrow');
   $('[data-name="Icon tile"]', r)?.classList.add('ico-wig');
 });
@@ -499,8 +504,10 @@ const links = N('136:700'); links && [...links.children].forEach((c, i) => rv(c,
 const footMap = { 'Lead Management': 'modules', 'Dispatch': 'modules', 'Pricing Automation': 'modules', 'Invoicing': 'modules', 'Reports': 'modules', 'Account Security': 'modules', 'Customer Portal': 'modules', 'Carlink Loadboard': 'loadb', 'Features': 'problem', 'Integrations': 'integr', 'Pricing': 'pricing', 'Customers': 'testi', 'Contact': 'faq' };
 links && $$('p', links).forEach((p, i) => {
   const col = p.parentElement; if (p === col.firstElementChild) return; // column titles
-  const t = textOf(p); const target = footMap[t];
-  if (target) { p.classList.add('flink'); p.style.display = 'inline-block'; p.style.width = 'auto'; p.dataset.link = 1; p.setAttribute('role', 'link'); p.tabIndex = 0; p.addEventListener('click', go(target)); p.addEventListener('keydown', e => { if (e.key === 'Enter') go(target)(); }); }
+  const t = textOf(p), group = textOf(col.firstElementChild);
+  const pages = { Blog: 'blog', Contact: 'contact', Tutorials: 'tutorials', Terms: 'terms', Privacy: 'privacy-policy', DPA: 'dpa', Security: 'security' };
+  const open = group === 'Platform' && FEATURE_PAGES[t] ? openFeature(t) : pages[t] ? openPage(pages[t]) : footMap[t] ? go(footMap[t]) : null;
+  if (open) { p.classList.add('flink'); p.style.display = 'inline-block'; p.style.width = 'auto'; p.dataset.link = 1; p.setAttribute('role', 'link'); p.tabIndex = 0; p.addEventListener('click', open); p.addEventListener('keydown', e => { if (e.key === 'Enter') open(); }); }
 });
 $$('[data-name="Social"] > *', ft).forEach(s => s.classList.add('soc'));
 const dotEl = $('[data-name="Status"] > :first-child', ft); dotEl?.classList.add('stat-dot');
@@ -630,5 +637,5 @@ if (MOTION) {
 
 // static / reduced motion: make sure everything is visible
 if (!MOTION) $$('.in,[data-rv],.split,.step,.quad,.core').forEach(e => e.classList.add('in'));
-addEventListener('load', () => { fit(); onScroll(); });
+addEventListener('load', () => { fit(); onScroll(); const id = location.hash.slice(1); if (id) setTimeout(() => scrollToId(id), MOTION ? 60 : 0); });
 }
