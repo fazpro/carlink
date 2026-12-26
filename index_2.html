@@ -11283,6 +11283,22 @@ Load ID [quote_number].
     </div>
     <div class="modal__foot"><button class="btn-secondary" type="button" data-close>Cancel</button><button class="btn-primary" type="button" data-cr-submit disabled>Submit</button></div>
   </div>
+  <!-- o-rate modal: Figma 15.8 B / 15.9 B -->
+  <div class="modal or-modal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="m-orate-t" data-modal="o-rate" style="--w:480px" hidden>
+    <div class="or-head"><h2 id="m-orate-t" class="or-head__t">Rate the carrier</h2><button class="or-head__x" type="button" aria-label="Close" data-close><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="m3 3 8 8m0-8-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
+    <div class="or-body">
+      <div class="or-who"><span class="ld-avatar" data-or="ava"></span><div class="or-who__t"><b data-or="name"></b><span data-or="ids"></span></div></div>
+      <div class="or-route">
+        <div class="or-route__top"><b data-or="load"></b><span data-or="date"></span></div>
+        <div class="or-track" aria-hidden="true"><img data-or="i0" width="16" height="16" alt=""><i></i><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M17.917 12.916C18.1503 12.916 18.3337 13.0993 18.3337 13.3327V14.166C18.3337 15.5493 17.217 16.666 15.8337 16.666C15.8337 15.291 14.7087 14.166 13.3337 14.166C11.9587 14.166 10.8337 15.291 10.8337 16.666H9.16699C9.16699 15.291 8.04199 14.166 6.66699 14.166C5.29199 14.166 4.16699 15.291 4.16699 16.666C2.78366 16.666 1.66699 15.5493 1.66699 14.166V12.4993C1.66699 12.041 2.04199 11.666 2.50033 11.666H10.417C10.9695 11.666 11.4994 11.4465 11.8901 11.0558C12.2808 10.6651 12.5003 10.1352 12.5003 9.58268V4.99935C12.5003 4.54102 12.8753 4.16602 13.3337 4.16602H14.0337C14.6337 4.16602 15.1837 4.49102 15.4837 5.00768L16.017 5.94102C16.092 6.07435 15.992 6.24935 15.8337 6.24935C15.2811 6.24935 14.7512 6.46884 14.3605 6.85954C13.9698 7.25024 13.7503 7.78015 13.7503 8.33268V10.8327C13.7503 11.3852 13.9698 11.9151 14.3605 12.3058C14.7512 12.6965 15.2811 12.916 15.8337 12.916H17.917Z"/><path fill="currentColor" d="M6.66634 18.3327C7.10837 18.3327 7.53229 18.1571 7.84485 17.8445C8.15741 17.532 8.33301 17.108 8.33301 16.666C8.33301 16.224 8.15741 15.8001 7.84485 15.4875C7.53229 15.1749 7.10837 14.9993 6.66634 14.9993C6.22431 14.9993 5.80039 15.1749 5.48783 15.4875C5.17527 15.8001 4.99967 16.224 4.99967 16.666C4.99967 17.108 5.17527 17.532 5.48783 17.8445C5.80039 18.1571 6.22431 18.3327 6.66634 18.3327ZM13.333 18.3327C13.775 18.3327 14.199 18.1571 14.5115 17.8445C14.8241 17.532 14.9997 17.108 14.9997 16.666C14.9997 16.224 14.8241 15.8001 14.5115 15.4875C14.199 15.1749 13.775 14.9993 13.333 14.9993C12.891 14.9993 12.4671 15.1749 12.1545 15.4875C11.8419 15.8001 11.6663 16.224 11.6663 16.666C11.6663 17.108 11.8419 17.532 12.1545 17.8445C12.4671 18.1571 12.891 18.3327 13.333 18.3327ZM18.333 10.441V11.666H15.833C15.3747 11.666 14.9997 11.291 14.9997 10.8327V8.33268C14.9997 7.87435 15.3747 7.49935 15.833 7.49935H16.908L18.1163 9.61602C18.258 9.86602 18.333 10.1493 18.333 10.441ZM10.8997 1.66602H4.74134C4.02863 1.66622 3.33812 1.91398 2.78788 2.36695C2.23763 2.81992 1.86181 3.44996 1.72467 4.14935H5.36634C5.68301 4.14935 5.93301 4.40768 5.93301 4.72435C5.93301 5.04102 5.68301 5.29102 5.36634 5.29102H0.783C0.4663 5.29102 0.208 5.04102 0.208 4.72435C0.208 4.40768 0.4663 4.14935 0.783 4.14935H1.66634V6.44102H3.83301C4.14967 6.44102 4.40801 6.69935 4.40801 7.01602C4.40801 7.33268 4.14967 7.58268 3.83301 7.58268H0.783C0.4663 7.58268 0.208 7.33268 0.208 7.01602C0.208 6.69935 0.4663 6.44102 0.783 6.44102H1.66634V8.73268H2.30801C2.62467 8.73268 2.88301 8.99102 2.88301 9.30768C2.88301 9.62435 2.62467 9.87435 2.30801 9.87435H1.66634V10.066C1.66634 10.5243 2.04134 10.8993 2.49967 10.8993H10.1247C10.9747 10.8993 11.6663 10.2077 11.6663 9.35768V2.43268C11.6663 2.00768 11.3247 1.66602 10.8997 1.66602Z"/></svg><i></i><img data-or="i1" width="16" height="16" alt=""></div>
+        <div class="or-cities"><div><span data-or="c0"></span><small data-or="z0"></small></div><div><span data-or="c1"></span><small data-or="z1"></small></div></div>
+      </div>
+      <div class="or-q"><div class="or-q__top"><span class="or-q__t" id="or-q-t">How did the carrier do?</span><span class="or-q__w" data-or="word" aria-live="polite"></span></div>
+        <div class="or-tiles" role="radiogroup" aria-labelledby="or-q-t"><button class="or-tile" type="button" role="radio" aria-checked="false" aria-label="1 of 5" data-v="1"><svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg><span>1</span></button><button class="or-tile" type="button" role="radio" aria-checked="false" aria-label="2 of 5" data-v="2"><svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg><span>2</span></button><button class="or-tile" type="button" role="radio" aria-checked="false" aria-label="3 of 5" data-v="3"><svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg><span>3</span></button><button class="or-tile" type="button" role="radio" aria-checked="false" aria-label="4 of 5" data-v="4"><svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg><span>4</span></button><button class="or-tile" type="button" role="radio" aria-checked="false" aria-label="5 of 5" data-v="5"><svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg><span>5</span></button></div></div>
+      <label class="or-c" data-or="cbox" hidden><span>Comment (optional)</span><textarea data-or="comment"></textarea></label>
+    </div>
+    <div class="modal__foot or-foot"><button class="btn-secondary" type="button" data-close>Cancel</button><button class="btn-primary" type="button" data-or="save" disabled>Save rating</button></div>
+  </div>
   <div class="modal o-modal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="m-ocm-t" data-modal="o-carriers" style="--w:580px" hidden>
     <div class="modal__head"><div class="modal__titles"><h2 id="m-ocm-t" class="modal__h"><span class="modal__title">Carrier matches</span></h2><p class="modal__sub o-sub-blue">Los Angeles, CA → Miami, FL · 90001 → 33101</p></div><button class="modal__close" type="button" aria-label="Close" data-close><img data-src="assets/icons/close14.svg" data-o-src width="14" height="14" alt=""></button></div>
     <div class="modal__body modal__body--12">
@@ -18561,9 +18577,10 @@ html[data-theme="dark"] .rx-bo .btn-secondary img, html[data-theme="dark"] .rx-d
         nm.appendChild(item(SVG.truckFast, "Dispatch", dspBtn));
       } else {
         nm.appendChild(item(SVG.edit, "Edit", editBtn));
-        nm.appendChild(item(SVG.cancel, "Cancel dispatch", cancelBtn));
+        var isDel = od.classList.contains("or-is-delivered");
+        if (!isDel) nm.appendChild(item(SVG.cancel, "Cancel dispatch", cancelBtn));
         nm.appendChild(item(SVG.dollar, "Create payment", payBtn));
-        nm.appendChild(item(SVG.check, "Mark as delivered", delivBtn));
+        if (!isDel) nm.appendChild(item(SVG.check, "Mark as delivered", delivBtn));
       }
     }
     buildNarrow();
@@ -18646,6 +18663,7 @@ html[data-theme="dark"] .rx-bo .btn-secondary img, html[data-theme="dark"] .rx-d
       saved = null; buildNarrow();
     }
     cancelBtn.addEventListener("click", clearDispatched);
+    window.CarlinkDispatch = { set: setDispatched, clear: clearDispatched, menu: buildNarrow, delivBtn: delivBtn };
   });
 
   /* 22 — Pricing on the order details page: Central Dispatch is not connected */
@@ -26705,6 +26723,201 @@ main[data-view="orders"] .btn-columns { background: var(--soft-gray); border-col
   window.CarlinkM_adminB = { sync: sync };
 })();
 </script>
+<!-- o-rate:start --><style>
+/* Orders → Delivered → Carrier: rate the carrier (Figma 15.7, 15.8 B, 15.9 B, 15.10) */
+.or-is-delivered .oh-dsp-btn { display: none !important; }
+.or-is-delivered [data-o-status] { background: rgba(13, 194, 104, .12); color: #0dc268; }
+.oh-di__kv.or-kv { align-items: center; min-height: 17px; }
+.or-kv .btn-secondary { flex: none; height: 29px; padding: 0 12px; font-size: 14px; line-height: 17px; }
+.or-val { display: inline-flex; align-items: center; gap: 8px; }
+.or-stars { display: inline-flex; gap: 2px; color: var(--soft-gray); }
+.or-stars svg { width: 16px; height: 16px; }
+.or-stars .is-on { color: #f5a524; }
+
+.or-head { position: relative; display: flex; align-items: flex-start; justify-content: space-between; flex: none; height: 84px; padding: 20px 12px 0 24px; background: linear-gradient(90deg, #005ff9, #5b9bff); color: #fff; }
+.or-head__t { margin: 0; font-size: 18px; font-weight: 500; line-height: 22px; }
+.or-head__x { display: grid; place-items: center; width: 36px; height: 36px; margin-top: -8px; border: 0; border-radius: 8px; background: none; color: #fff; cursor: pointer; transition: background .15s; }
+.or-head__x:hover { background: rgba(255, 255, 255, .16); }
+.or-head__x:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.or-body { display: flex; flex-direction: column; gap: 20px; padding: 12px 24px 8px; }
+.or-who { position: relative; display: flex; align-items: center; min-height: 39px; padding-left: 84px; }
+.or-who .ld-avatar { position: absolute; left: 0; top: -34px; }
+html[data-theme="dark"] .or-who .ld-avatar { background: #14284d; }
+.or-who__t { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.or-who__t b { font-size: 16px; font-weight: 500; line-height: 19px; color: var(--black); }
+.or-who__t span { font-size: 13px; line-height: 16px; color: var(--light-black); }
+.or-route { display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 12px; background: var(--bg); }
+.or-route__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; line-height: 17px; color: var(--light-black); }
+.or-route__top b { font-size: 14px; font-weight: 500; color: var(--black); }
+.or-track { display: flex; align-items: center; gap: 8px; color: var(--main); }
+.or-track i { flex: 1; height: 1.5px; background: repeating-linear-gradient(90deg, #bec7d6 0 4px, transparent 4px 8px); }
+.or-cities { display: flex; justify-content: space-between; gap: 8px; }
+.or-cities div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.or-cities div + div { text-align: right; }
+.or-cities span { font-size: 14px; line-height: 17px; color: var(--black); }
+.or-cities small { font-size: 13px; line-height: 16px; color: var(--light-black); }
+.or-q { display: flex; flex-direction: column; gap: 10px; }
+.or-q__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 19px; }
+.or-q__t { font-size: 16px; font-weight: 500; line-height: 19px; color: var(--black); }
+.or-q__w { font-size: 14px; font-weight: 500; line-height: 17px; color: var(--black); }
+.or-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.or-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0 10px; border: 0; border-radius: 12px; background: var(--bg); color: #c9cfd9; font: inherit; cursor: pointer; transition: background .15s, color .15s, transform .12s; }
+html[data-theme="dark"] .or-tile { color: #475569; }
+.or-tile svg { width: 33px; height: 33px; }
+.or-tile span { font-size: 13px; font-weight: 500; line-height: 16px; color: var(--light-black); }
+.or-tile.is-on, html[data-theme="dark"] .or-tile.is-on { background: rgba(245, 165, 36, .14); color: #f5a524; }
+.or-tile.is-on span { color: var(--black); }
+.or-tile:active { transform: scale(.97); }
+.or-tile:focus-visible { outline: 2px solid var(--main); outline-offset: 2px; }
+.or-c { display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 17px; color: var(--black); }
+.or-c[hidden] { display: none; }
+.or-c textarea { display: block; width: 100%; height: 80px; padding: 10px 12px; border: 0; border-radius: 8px; background: var(--bg); color: var(--black); font: inherit; line-height: 1.4; resize: none; outline: 0; box-sizing: border-box; }
+.or-c textarea:focus { box-shadow: 0 0 0 1.5px var(--main), 0 0 0 4px var(--main-12); }
+.or-foot { gap: 8px; }
+.or-foot .btn-secondary, .or-foot .btn-primary { height: 35px; padding: 0 16px; font-size: 14px; }
+@media (max-width: 767px) {
+  .modal.or-modal { top: auto !important; bottom: 0 !important; left: 0 !important; right: 0 !important; transform: none !important; width: 100% !important; max-width: none !important; max-height: calc(100dvh - 48px) !important; padding-bottom: env(safe-area-inset-bottom, 0px); border-radius: 20px 20px 0 0 !important; animation: m-up .32s var(--ease-out-expo, ease) !important; }
+  .modal.or-modal.is-leaving { animation: m-down .2s ease-in forwards !important; }
+  .or-head { padding: 20px 8px 0 16px; }
+  .or-head__x { width: 44px; height: 44px; margin-top: -12px; }
+  .or-body { padding: 12px 16px 4px; }
+  .or-c textarea { font-size: 16px; border-radius: 12px; }
+  .or-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 16px; }
+  .or-foot .btn-secondary, .or-foot .btn-primary { height: 48px; border-radius: 12px; font-size: 16px; justify-content: center; }
+  .or-kv .btn-secondary { height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .or-tile { transition: none; } .modal.or-modal { animation: none !important; } }
+</style><script>
+(function () {
+  "use strict";
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var D = window.CarlinkDispatch, od = $('[data-view="order"]'), M = $('[data-modal="o-rate"]'), panel = $('[data-otab-panel="delivered"]');
+  if (!D || !od || !M) return;
+  var A = window.__A || {}, STAR = '<svg viewBox="0 0 33 33" aria-hidden="true"><path fill="currentColor" d="M14.6811 4.0623C15.5816 2.31257 18.1059 2.31257 19.0063 4.0623L22.0403 9.9582C22.0906 10.056 22.1852 10.1241 22.2947 10.1414L28.8896 11.1816C30.8456 11.4901 31.6251 13.8638 30.2263 15.2529L25.5051 19.9409C25.4269 20.0186 25.3909 20.1285 25.4082 20.2368L26.4488 26.7798C26.7572 28.7189 24.7155 30.1866 22.9494 29.2956L17.0012 26.2947C16.9023 26.2448 16.7852 26.2448 16.6863 26.2947L10.7381 29.2956C8.97194 30.1866 6.93033 28.7189 7.23873 26.7798L8.27934 20.2368C8.29657 20.1285 8.26053 20.0186 8.18233 19.9409L3.46112 15.2529C2.0624 13.8638 2.84186 11.4901 4.79794 11.1816L11.3928 10.1414C11.5023 10.1241 11.5968 10.056 11.6472 9.9582L14.6811 4.0623Z"/></svg>';
+  var WORDS = ["", "Poor", "Fair", "Good", "Very good", "Excellent"];
+  var f = {}; $$("[data-or]", M).forEach(function (n) { f[n.dataset.or] = n; });
+  var txt = function (n) { return n ? n.textContent.replace(/\s+/g, " ").trim() : ""; };
+  f.i0.src = A["assets/icons/dOrigin.svg"] || ""; f.i1.src = A["assets/icons/dDest.svg"] || "";
+
+  var ratings = {};      // order id → 1…5, kept for the session
+  var cur = null;        // delivered order on screen: { id, name, phone, date, row }
+  var undo = [];         // what was changed on the shared order page
+  function put(n, v) { if (!n) return; var o = n.textContent; undo.push(function () { n.textContent = o; }); n.textContent = v; }
+  function attr(n, k, v) { if (!n) return; var o = n.getAttribute(k); undo.push(function () { if (o == null) n.removeAttribute(k); else n.setAttribute(k, o); }); n.setAttribute(k, v); }
+  function kv(head, key) {
+    var sec = $$(".ld-list", od).filter(function (s) { return txt($(".ld-list__head", s)) === head; })[0];
+    var row = sec && $$(".ld-kv", sec).filter(function (r) { return txt($(".ld-kv__k", r)) === key; })[0];
+    return row && $(".ld-kv__v", row);
+  }
+  function orderId() { var m = /^#\/?order\/([^/]+)$/.exec(location.hash); return m ? decodeURIComponent(m[1]) : ""; }
+  function initials(n) { return n.split(" ").slice(0, 2).map(function (w) { return w.charAt(0); }).join("").toUpperCase(); }
+  function carrierRow(name) { return $$('[data-view="carriers"] .row').filter(function (r) { return txt($(".cc-name .t", r)) === name; })[0]; }
+  function toast(msg) {
+    var t = document.createElement("div"); t.className = "cr-toast"; t.setAttribute("role", "status"); t.textContent = msg;
+    document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200);
+  }
+
+  /* ---------- Delivered tab → order page ---------- */
+  var rows = panel ? $$(".row[data-oid]", panel) : [];
+  rows.forEach(function (r) { r.classList.add("is-link"); r.dataset.href = "#order/" + r.dataset.oid; r.tabIndex = 0; });
+  if (panel) panel.addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.matches(".row.is-link")) location.hash = e.target.dataset.href.slice(1); });
+
+  // the Delivered list shortens this carrier's name; the full one is in the carriers list
+  var FULL = { "(554) 541-4247": "Summit Carriers LLC" };
+  function fill(r) {
+    var stops = $$(".oc-route .route__line", r), veh = $(".vehicle__photo", r), lines = $$(".oc-contacts .contact-cell__val", r);
+    var phone = txt($(".oc-carrier .contact-cell__val", r)), name = FULL[phone] || txt($(".o-carrier__name", r));
+    var c = carrierRow(name), id = r.dataset.oid, date = txt($(".oc-date .t", r));
+    D.set({ cd: true, name: name, logo: ($('[data-modal="pricing"] .tab .brand-logo') || $(".brand-logo") || {}).src || "", pay: {}, cpay: "", city: c ? txt($(".cc-city .t", c)) + ", " + txt($(".cc-state .t", c)) : "", pickup: "", delivery: "" });
+    put($(".crumbs__current", od), id); put($(".page-title", od), id);
+    put($(".ld-avatar", od), initials(txt($(".oc-shipper .contact-cell__name", r)))); put($(".ld-profile__name", od), txt($(".oc-shipper .contact-cell__name", r)));
+    var ch = $$(".ld-profile .ld-chan", od);
+    lines.forEach(function (l, i) { if (!ch[i]) return; var v = $(".ld-chan__val", ch[i]); put(v, txt(l)); if (v.href) attr(v, "href", "mailto:" + txt(l)); attr($(".ld-copy", ch[i]), "data-copy", txt(l)); });
+    $$(".ld-route .ld-stop", od).forEach(function (s, i) { var t = $$(".route__line > .t", r.contains(stops[i]) ? r : r).slice(i * 2, i * 2 + 2); if (!t[1]) return; put($("span:not(.ld-stop__zip)", s), txt(t[0])); put($(".ld-stop__zip", s), txt(t[1])); });
+    if (veh) { put($(".ld-veh__name", od), txt($(".vehicle__name", r))); put($(".ld-veh__type", od), txt($(".vtype", r)).toUpperCase()); attr($(".ld-veh__photo", od), "src", veh.currentSrc || veh.src); attr($(".ld-veh__photo", od), "alt", txt($(".vehicle__name", r))); }
+    var cities = $$(".ld-route .ld-stop > span:not(.ld-stop__zip)", od).map(txt);
+    put($("[data-o-map] span", od), cities.join(" → "));
+    [["Total tariff", "tariff"], ["Deposit", "deposit"], ["Carrier pay", "cpay"]].forEach(function (p) { put(kv("Payments", p[0]), txt($(".oc-" + p[1], r))); });
+    put(kv("Payments", "COD to carrier"), "—"); put(kv("Shipping information", "Notes from shipper"), "N/A");
+    ["1st avail pickup", "Dispatched", "Load"].forEach(function (k) { put(kv("Dates", k), "—"); });
+    var ph = $$(".oh-di__box--wide .oh-di__v", od)[1]; if (ph) ph.textContent = phone;
+    delivered({ id: id, name: name, date: date });
+  }
+
+  /* ---------- delivered state ---------- */
+  function delivered(o) {
+    cur = o;
+    od.classList.add("or-is-delivered", "mo-is-delivered");
+    put($("[data-o-status]", od), "Delivered"); put(kv("Dates", "Delivered"), o.date);
+    D.menu(); paintRow();
+  }
+  function leave() {
+    if (!cur) return;
+    while (undo.length) undo.pop()();
+    od.classList.remove("or-is-delivered", "mo-is-delivered");
+    cur = null; D.clear();
+  }
+  function paintRow() {
+    var box = $(".oh-di__box--wide", od); if (!box || !cur) return;
+    var old = $(".or-kv", box); if (old) old.remove();
+    var v = ratings[cur.id], d = document.createElement("div"); d.className = "oh-di__kv or-kv";
+    d.innerHTML = '<span class="oh-di__k">Rating</span>' + (v
+      ? '<span class="or-val"><span class="or-stars" role="img" aria-label="' + v + ' of 5">' + [1, 2, 3, 4, 5].map(function (i) { return STAR.replace("<svg", '<svg class="' + (i <= v ? "is-on" : "") + '"'); }).join("") + "</span><span>" + WORDS[v] + "</span></span>"
+      : '<button class="btn-secondary" type="button" data-open="o-rate">Rate carrier</button>');
+    box.appendChild(d);
+  }
+  D.delivBtn.addEventListener("click", function () {
+    var n = new Date(), p = function (x) { return ("0" + x).slice(-2); };
+    var id = txt($(".page-title", od));
+    delivered({ id: id, name: txt($(".oh-di__box--wide .oh-di__v", od)), date: p(n.getMonth() + 1) + "/" + p(n.getDate()) + "/" + n.getFullYear() });
+    if (window.innerWidth > 767) toast("Order #" + id + " marked as delivered");
+  });
+
+  /* ---------- dialog ---------- */
+  var value = 0, tiles = $$(".or-tile", M);
+  function paint(v) { tiles.forEach(function (t) { t.classList.toggle("is-on", +t.dataset.v <= v); }); }
+  function setValue(v) {
+    value = v; paint(v);
+    tiles.forEach(function (t) { var on = +t.dataset.v === v; t.setAttribute("aria-checked", on ? "true" : "false"); t.tabIndex = on || (!v && t === tiles[0]) ? 0 : -1; });
+    f.word.textContent = WORDS[v]; f.cbox.hidden = !v; f.save.disabled = !v;
+  }
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest('[data-open="o-rate"]') || !cur) return;
+    var c = carrierRow(cur.name), s = $$(".ld-route .ld-stop", od);
+    f.ava.textContent = initials(cur.name); f.name.textContent = cur.name;
+    f.ids.textContent = c ? "USDOT " + txt($(".cc-dot .t", c)) + " · MC " + txt($(".cc-mc .t", c)) : "";
+    f.load.textContent = "Load " + cur.id; f.date.textContent = "Delivered " + cur.date;
+    s.forEach(function (x, i) { f["c" + i].textContent = txt($("span:not(.ld-stop__zip)", x)); f["z" + i].textContent = txt($(".ld-stop__zip", x)); });
+    f.comment.value = ""; setValue(0);
+  }, true);
+  tiles.forEach(function (t) {
+    t.addEventListener("click", function () { setValue(+t.dataset.v); });
+    t.addEventListener("mouseenter", function () { if (window.matchMedia("(hover: hover)").matches) paint(+t.dataset.v); });
+  });
+  $(".or-tiles", M).addEventListener("mouseleave", function () { paint(value); });
+  $(".or-tiles", M).addEventListener("keydown", function (e) {
+    var d = e.key === "ArrowRight" || e.key === "ArrowUp" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowDown" ? -1 : 0; if (!d) return;
+    e.preventDefault(); setValue(Math.max(1, Math.min(5, value + d))); tiles[value - 1].focus();
+  });
+  f.save.addEventListener("click", function () {
+    if (!value || !cur) return;
+    ratings[cur.id] = value;
+    $("[data-close]", M).click(); paintRow(); toast("Rating saved");
+  });
+
+  /* ---------- routing: the order page is shared, so put it back when another order opens ---------- */
+  function onRoute() {
+    var id = orderId();
+    if (cur && cur.id === id) return;
+    leave();
+    var r = id && rows.filter(function (x) { return x.dataset.oid === id; })[0];
+    if (r) fill(r);
+  }
+  document.addEventListener("carlink:route", onRoute);
+  onRoute();
+})();
+</script><!-- o-rate:end -->
 <!-- ai-js:start --><script>
 /* Carlink AI sphere — physically shaded glass sphere with a slow inner light field */
 window.CaiOrb = (function () {
